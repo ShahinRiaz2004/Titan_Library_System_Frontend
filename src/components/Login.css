@@ -1,0 +1,161 @@
+/* Center the entire card on the viewport */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card layout */
+.login-card {
+  text-align: center;
+  
+  background: #093C5D;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 400px;
+}
+.login-card img {
+  height: 6rem;
+}
+
+.login-card h2 {
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+  font-size: 1.75rem;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 0.9rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+/* Error banner */
+.error-message {
+  background-color: #fee2e2;
+  color: #dc2626;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #fca5a5;
+}
+
+/* Form Styling */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+
+
+.input-group input {
+  padding: 0.05rem;
+  border: none;
+  border-bottom: 1.9px solid #000000;
+  margin:  1rem 0px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+  background-color: transparent;
+  color: white;
+}
+.input-group input::placeholder{
+  color: #FFFFFF;
+}
+
+
+.input-group input:focus {
+  outline: none;
+  border-color: #ffffff;
+}
+
+/* Actions Row (Remember me / Forgot pass) */
+.form-actions {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  font-size: 0.85rem;
+  text-align: right;
+}
+
+.remember-me {
+  color: #4b5563;
+  
+  align-items: center;
+  gap: 0.25rem;
+  cursor: pointer;
+}
+
+.forgot-password {
+  color: #ffffff;
+  text-decoration: none;
+  text-align: right;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+/* Button styling */
+.login-btn {
+  background-color: #ffffff;
+  color: #093C5D;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 0.5rem;
+}
+
+.login-btn:hover {
+  background-color: #c1cee9ba;
+}
+
+/* Bottom Sign-up Redirect */
+.signup-redirect {
+  text-align: center;
+  font-size: 0.875rem;
+  color: #9b9fa7;
+  margin-top: 1.5rem;
+}
+
+.signup-redirect a {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-redirect a:hover {
+  text-decoration: underline;
+}
+.success-state {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.success-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.success-state .subtitle {
+  margin-bottom: 0;
+}

@@ -1,0 +1,22 @@
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import Login from './components/Login';
+import SignUp from './components/SignUp'; // We will create this next
+import ForgotPassword from './components/ForgotPassword';
+const App = () => {
+  return (
+    <Router>
+      <Routes>
+        {/* Redirect empty path straight to login */}
+        <Route path="/" element={<Navigate to="/login" />} />
+        
+        {/* Define paths for our pages */}
+        <Route path="/login" element={<Login />} />
+        <Route path="/signup" element={<SignUp />} />
+        <Route path="/forgot-password" element={<ForgotPassword />} />
+      </Routes>
+    </Router>
+  );
+};
+
+export default App;
