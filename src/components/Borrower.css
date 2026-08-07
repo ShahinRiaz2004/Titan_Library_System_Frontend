@@ -1,0 +1,225 @@
+/* Dashboard View Base Layout */
+.readowl-dashboard-view {
+  padding: 2rem;
+  background-color: #fcfaf7;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Single-Row Control Nav Bar */
+.single-row-top-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+/* 1. Segmented Pill Tab Switcher */
+.segmented-tabs-capsule {
+  display: inline-flex;
+  align-items: center;
+  background-color: #f8f3ec;
+  border: 1px solid #ebd3c2;
+  border-radius: 30px;
+  padding: 4px;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.segmented-tabs-capsule .tab-item {
+  border: none;
+  background: transparent;
+  padding: 0.55rem 1.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #7a6855;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.segmented-tabs-capsule .tab-item.active {
+  background-color: #ffffff;
+  color: #333333;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* 2. Cream Search Input Bar */
+.cream-search-bar {
+  display: flex;
+  align-items: center;
+  background-color: #fcfaf7;
+  border: 1px solid #e9decb;
+  border-radius: 30px;
+  padding: 0.55rem 1.25rem;
+  flex: 1;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.cream-search-bar .search-icon {
+  color: #8c7b6c;
+  font-size: 1.2rem;
+  margin-right: 0.6rem;
+}
+
+.cream-search-bar input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  color: #333333;
+  font-size: 0.95rem;
+}
+
+.cream-search-bar input::placeholder {
+  color: #a89a8c;
+}
+
+/* 3. Action Pill Buttons */
+.top-nav-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.brown-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: #7a6855;
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  padding: 0.65rem 1.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(122, 104, 85, 0.2);
+  transition: background-color 0.2s ease-in-out;
+  white-space: nowrap;
+}
+
+.brown-pill-btn:hover {
+  background-color: #635342;
+}
+
+/* Table Shelf Container */
+.all-books-view-container {
+  background-color: #ffffff;
+  border: 1px solid #e8dfd3;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.shelf-header h2 {
+  font-size: 1.25rem;
+  color: #5c4e40;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Modal Overlay Styling */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(2px);
+}
+
+.borrow-style-modal {
+  background-color: #ffffff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border: 1px solid #e2d9cd;
+}
+
+.modal-close-icon {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  background: none;
+  border: none;
+  color: #7a6855;
+  cursor: pointer;
+  padding: 0.3rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close-icon:hover {
+  background-color: #f3efe9;
+}
+
+.modal-title {
+  font-size: 1.35rem;
+  color: #5c4e40;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.borrow-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.underline-input-group {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid #e2d9cd;
+  padding: 0.5rem 0.25rem;
+}
+
+.underline-input-group:focus-within {
+  border-color: #7a6855;
+}
+
+.underline-input-group .input-left-icon {
+  color: #7a6855;
+  font-size: 1.2rem;
+  margin-right: 0.75rem;
+}
+
+.underline-input-group input,
+.underline-input-group select {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 0.95rem;
+  color: #333333;
+}
+
+.borrow-submit-btn {
+  margin-top: 0.5rem;
+  background-color: #7a6855;
+  color: #ffffff;
+  border: none;
+  border-radius: 25px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 100%;
+}
+
+.borrow-submit-btn:hover {
+  background-color: #635342;
+}

@@ -26,7 +26,7 @@ const ForgotPassword = () => {
   return (
     <div className="login-container">
       <div className="login-card">
-        <img src="/Libary.png" alt="" />
+        
         <h2>TITAN LIBRARY</h2>
         
         {!isSubmitted ? (

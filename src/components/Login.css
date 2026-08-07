@@ -1,161 +1,162 @@
-/* Center the entire card on the viewport */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+* { box-sizing: border-box; }
+
 .login-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   min-height: 100vh;
-  background-color: #f3f4f6;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #EDE3CC;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(31,61,43,0.05), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(169,129,45,0.06), transparent 40%);
+  padding: 24px;
+  font-family: 'Inter', sans-serif;
 }
 
-/* Card layout */
 .login-card {
-  text-align: center;
-  
-  background: #093C5D;
-  padding: 2.5rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
   width: 100%;
   max-width: 400px;
-}
-.login-card img {
-  height: 6rem;
+  background: #F8F2E4;
+  border: 1px solid #D9CBA8;
+  border-radius: 4px;
+  padding: 44px 38px 36px;
+  position: relative;
+  box-shadow: 0 1px 2px rgba(43,36,32,0.08), 0 12px 32px rgba(43,36,32,0.12);
 }
 
-.login-card h2 {
-  margin-bottom: 0.5rem;
-  color: #ffffff;
-  font-size: 1.75rem;
+/* thread-punch corners, like a library index card */
+.login-card::before,
+.login-card::after {
+  content: '';
+  position: absolute;
+  top: 14px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #EDE3CC;
+  box-shadow: inset 0 1px 2px rgba(43,36,32,0.35);
+}
+.login-card::before { left: 14px; }
+.login-card::after { right: 14px; }
+
+.login-header {
   text-align: center;
-  margin-top: 1rem;
+  margin-bottom: 30px;
+  padding-bottom: 22px;
+  border-bottom: 1px dashed #C9BCA0;
 }
 
-.subtitle {
-  color: #6b7280;
-  font-size: 0.9rem;
-  text-align: center;
-  margin-bottom: 2rem;
+.login-header h2 {
+  font-family: 'Fraunces', serif;
+  color: #1F3D2B;
+  font-size: 15px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin: 0 0 18px;
+  text-transform: uppercase;
 }
 
-/* Error banner */
+.login-header h3 {
+  font-family: 'Fraunces', serif;
+  color: #2B2420;
+  font-size: 27px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.login-header p {
+  color: #6B5F4F;
+  font-size: 13.5px;
+  margin: 0;
+}
+
 .error-message {
-  background-color: #fee2e2;
-  color: #dc2626;
-  padding: 0.75rem;
-  border-radius: 6px;
-  font-size: 0.85rem;
-  margin-bottom: 1.5rem;
-  border: 1px solid #fca5a5;
+  background: rgba(139,58,58,0.08);
+  border: 1px solid rgba(139,58,58,0.35);
+  color: #8B3A3A;
+  padding: 9px 14px;
+  border-radius: 2px;
+  font-size: 13px;
+  margin-bottom: 18px;
+  text-align: center;
 }
 
-/* Form Styling */
 .login-form {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  gap: 20px;
 }
 
 .input-group {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 6px;
 }
 
-
+.input-group label {
+  color: #6B5F4F;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
 
 .input-group input {
-  padding: 0.05rem;
+  background: transparent;
   border: none;
-  border-bottom: 1.9px solid #000000;
-  margin:  1rem 0px;
-  font-size: 1rem;
-  transition: border-color 0.2s ease;
-  background-color: transparent;
-  color: white;
-}
-.input-group input::placeholder{
-  color: #FFFFFF;
-}
-
-
-.input-group input:focus {
+  border-bottom: 1.5px solid #C9BCA0;
+  border-radius: 0;
+  padding: 8px 2px;
+  color: #2B2420;
+  font-size: 15px;
   outline: none;
-  border-color: #ffffff;
+  transition: border-color 0.2s ease;
 }
 
-/* Actions Row (Remember me / Forgot pass) */
+.input-group input::placeholder { color: #B3A688; }
+
+.input-group input:focus { border-bottom-color: #1F3D2B; }
+
 .form-actions {
   display: flex;
-  justify-content: end;
-  align-items: center;
-  font-size: 0.85rem;
-  text-align: right;
-}
-
-.remember-me {
-  color: #4b5563;
-  
-  align-items: center;
-  gap: 0.25rem;
-  cursor: pointer;
+  justify-content: flex-end;
+  margin-top: -10px;
 }
 
 .forgot-password {
-  color: #ffffff;
+  color: #A9812D;
+  font-size: 12.5px;
   text-decoration: none;
-  text-align: right;
 }
+.forgot-password:hover { text-decoration: underline; }
 
-.forgot-password:hover {
-  text-decoration: underline;
-}
-
-/* Button styling */
 .login-btn {
-  background-color: #ffffff;
-  color: #093C5D;
-  padding: 0.75rem;
+  background: #1F3D2B;
+  color: #F1E9D8;
   border: none;
-  border-radius: 6px;
-  font-size: 1rem;
+  border-radius: 2px;
+  padding: 13px;
+  font-family: 'Fraunces', serif;
+  font-size: 14.5px;
   font-weight: 600;
+  letter-spacing: 1px;
   cursor: pointer;
-  transition: background-color 0.2s ease;
-  margin-top: 0.5rem;
+  margin-top: 8px;
+  transition: background 0.2s ease;
 }
+.login-btn:hover { background: #16291D; }
 
-.login-btn:hover {
-  background-color: #c1cee9ba;
-}
-
-/* Bottom Sign-up Redirect */
 .signup-redirect {
   text-align: center;
-  font-size: 0.875rem;
-  color: #9b9fa7;
-  margin-top: 1.5rem;
+  color: #6B5F4F;
+  font-size: 13.5px;
+  margin-top: 26px;
 }
-
 .signup-redirect a {
-  color: #3b82f6;
-  text-decoration: none;
+  color: #A9812D;
   font-weight: 600;
+  text-decoration: none;
 }
-
-.signup-redirect a:hover {
-  text-decoration: underline;
-}
-.success-state {
-  text-align: center;
-  margin: 1.5rem 0;
-}
-
-.success-icon {
-  font-size: 3rem;
-  margin-bottom: 1rem;
-}
-
-.success-state .subtitle {
-  margin-bottom: 0;
-}
+.signup-redirect a:hover { text-decoration: underline; }
