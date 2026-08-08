@@ -1,8 +1,8 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import Login from './components/Login';
-import SignUp from './components/SignUp'; // We will create this next
-import ForgotPassword from './components/ForgotPassword';
+import Login from './components/Login.jsx';
+import SignUp from './components/SignUp.jsx'; // We will create this next
+import ForgotPassword from './components/ForgotPassword.jsx';
 import Dashboard from './components/Dashboard.jsx';
 
 const App = () => {
