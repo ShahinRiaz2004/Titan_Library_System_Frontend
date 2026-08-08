@@ -3,6 +3,8 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import Login from './components/Login';
 import SignUp from './components/SignUp'; // We will create this next
 import ForgotPassword from './components/ForgotPassword';
+import Dashboard from './components/Dashboard'; 
+
 const App = () => {
   return (
     <Router>
@@ -14,6 +16,8 @@ const App = () => {
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<SignUp />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />
+     {/* 2. Add the missing dashboard route here: */}
+        <Route path="/dashboard" element={<Dashboard />} /> 
       </Routes>
     </Router>
   );
