@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import Login from './components/Login';
 import SignUp from './components/SignUp'; // We will create this next
 import ForgotPassword from './components/ForgotPassword';
-import Dashboard from './components/Dashboard'; 
+import Dashboard from './components/Dashboard.jsx';
 
 const App = () => {
   return (
